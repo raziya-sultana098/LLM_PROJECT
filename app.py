@@ -4,83 +4,107 @@ from groq import Groq
 st.set_page_config(page_title = "myapp_llm" , layout = "centered")
 st.sidebar.title("Navigation")
 
-# ================= SIDEBAR UI =================
-
+# Sidebar Menu
 st.sidebar.title("🤖 AI Interview Assistant")
-st.sidebar.caption("Your Personal Interview Preparation Partner")
-
+st.sidebar.caption("Welcome to My Application")
 st.sidebar.divider()
 
-# Welcome section
-st.sidebar.subheader("Welcome!")
-st.sidebar.write(
-    "Prepare smarter and improve your technical interview skills with AI."
-)
+# Profile
+with st.sidebar.expander("👤 Profile"):
 
-st.sidebar.divider()
-
-# Profile section
-with st.sidebar.expander("👤 My Profile"):
+    st.subheader("Personal Details")
     st.write("**Name:** Raziya Sultana")
-    st.write("**USN:** Your USN")
     st.write("**College:** Your College Name")
+    st.write("**USN:** Your USN")
     st.write("**Department:** AI & ML")
+    st.write("**Semester:** 5th Semester")
+    st.write("**Location:** Tumkur, Karnataka")
+
+    st.divider()
+
+    st.subheader("Academic Details")
+    st.write("**Degree:** B.E.")
+    st.write("**Specialization:** Artificial Intelligence & Machine Learning")
     st.write("**CGPA:** Your CGPA")
 
-# Page information
-with st.sidebar.expander("ℹ️ About This Application"):
+    st.divider()
+
+    st.subheader("Technical Skills")
     st.write("""
-    AI Interview Assistant is an AI-powered platform
-    that generates technical interview questions and
-    answers according to the selected job role and
-    difficulty level.
+    - Python
+    - C Programming
+    - Machine Learning
+    - Generative AI
+    - Prompt Engineering
+    - AI Automation
+    - Web Development
+    - Data Structures and Algorithms
     """)
 
-# Features
-with st.sidebar.expander("✨ Key Features"):
+    st.divider()
+
+    st.subheader("Certifications")
     st.write("""
-    - Multiple job role selection
-    - Three difficulty levels
-    - Adjustable question count
-    - Multiple AI model options
-    - Instant question generation
-    - Detailed answers for practice
+    - Introduction to Python – Mavi Technologies
+    - Generative AI – Udemy
+    - AI Automation – Udemy
+    - Python Libraries with Machine Learning – Udemy
+    - DSA – Simplilearn
     """)
 
-# Supported job roles
-with st.sidebar.expander("💼 Supported Job Roles"):
+    st.divider()
+
+    st.subheader("Achievements")
     st.write("""
-    1. Python Developer
-    2. ML Developer
-    3. Data Analyst
-    4. Software Engineer
-    5. Network Engineer
+    - Winner of IEEE Student Branch Coding Challenge
     """)
 
-# Difficulty levels
-with st.sidebar.expander("📊 Difficulty Levels"):
+    st.divider()
+
+    st.subheader("Career Interests")
     st.write("""
-    **Beginner:** Basic concepts and fundamentals.
-
-    **Intermediate:** Practical knowledge and
-    technical problem-solving.
-
-    **Advanced:** Complex concepts and
-    scenario-based questions.
+    - AI & Machine Learning
+    - Cloud Computing
+    - DevOps
+    - Software Development
     """)
 
-# AI model information
-with st.sidebar.expander("🧠 AI Models"):
+
+# Page Information
+with st.sidebar.expander("ℹ️ Page Info"):
+
+    st.subheader("About the Application")
     st.write("""
-    **Qwen:** Large language model.
-
-    **GPT-OSS 120B:** Open-weight language model.
-
-    **GPT-OSS 20B:** Smaller open-weight language model.
+    AI Interview Assistant is an AI-powered application
+    developed to help students and job seekers prepare
+    for technical interviews.
     """)
 
-# Technology information
-with st.sidebar.expander("⚙️ Technologies Used"):
+    st.divider()
+
+    st.subheader("Purpose")
+    st.write("""
+    - Improve interview preparation.
+    - Practise technical questions.
+    - Improve technical knowledge.
+    - Build interview confidence.
+    """)
+
+    st.divider()
+
+    st.subheader("Application Features")
+    st.write("""
+    - AI-generated interview questions.
+    - Detailed answers.
+    - Multiple job roles.
+    - Different difficulty levels.
+    - Adjustable question count.
+    - Multiple AI models.
+    """)
+
+    st.divider()
+
+    st.subheader("Technologies Used")
     st.write("""
     - Python
     - Streamlit
@@ -88,27 +112,29 @@ with st.sidebar.expander("⚙️ Technologies Used"):
     - Large Language Models (LLMs)
     """)
 
-# How to use
-with st.sidebar.expander("📖 How to Use"):
+    st.divider()
+
+    st.subheader("How It Works")
     st.write("""
-    1. Select your job role.
-    2. Choose difficulty.
-    3. Select an AI model.
-    4. Set the number of questions.
-    5. Click Generate.
-    6. Practise the generated answers.
+    The application accepts user preferences
+    and sends a prompt to an AI model through
+    the Groq API. The generated interview
+    questions and answers are displayed
+    in the application.
     """)
 
-# Developer information
-with st.sidebar.expander("👩‍💻 Developer Information"):
-    st.write("**Developed by:** Raziya Sultana")
-    st.write("**Department:** AI & ML")
-    st.write("**Project:** AI Interview Assistant")
+    st.divider()
+
+    st.subheader("Developer")
+    st.write("Developed by Raziya Sultana")
 
 st.sidebar.divider()
+st.sidebar.caption("Powered by Python | Streamlit | Groq")
+st.sidebar.caption("Version 1.0")
 
-st.sidebar.caption("🚀 Powered by Python, Streamlit & Groq")
-st.sidebar.caption("Version 1.0 | AI Interview Assistant")
+
+
+
 
 
 
