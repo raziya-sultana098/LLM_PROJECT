@@ -4,40 +4,24 @@ from groq import Groq
 st.set_page_config(page_title = "myapp_llm" , layout = "centered")
 st.sidebar.title("Navigation")
 
-page = st.sidebar.radio(
-    "Select a page",
-    ["Profile", "Page Info"]
-)
-if page == "Profile":
+st.sidebar.title("Menu")
 
-    st.title("Student Profile")
+with st.sidebar.expander("Profile"):
+    st.write("Name: Raziya Sultana")
+    st.write("USN: Your USN")
+    st.write("College: Your College")
+    st.write("Department: AI & ML")
+    st.write("CGPA: Your CGPA")
 
-    st.write("**Name:** Raziya Sultana")
-    st.write("**USN:** Enter your USN")
-    st.write("**College:** Enter your college name")
-    st.write("**Department:** AI & ML")
-    st.write("**CGPA:** Enter your CGPA")
-elif page == "Page Info":
+with st.sidebar.expander("Page Info"):
+    st.write("AI Interview Assistant")
+    st.write("This application generates technical interview questions and answers using AI.")
+    st.write("Technology Used:")
+    st.write("- Python")
+    st.write("- Streamlit")
+    st.write("- Groq API")
+    st.write("- LLM")
 
-    st.title("About AI Interview Assistant")
-
-    st.write("""
-    AI Interview Assistant is an AI-powered web application
-    developed using Python and Streamlit.
-
-    **Features:**
-    - Select your job role.
-    - Choose interview difficulty.
-    - Select an AI model.
-    - Choose the number of questions.
-    - Generate interview questions with answers.
-
-    **Technology Used:**
-    - Python
-    - Streamlit
-    - Groq API
-    - Large Language Models
-    """)
 
 st.title("AI Interview Assistant")
 st.caption("Launched by Raziya Sultana")
